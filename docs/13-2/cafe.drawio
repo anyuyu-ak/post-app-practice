@@ -1,0 +1,53 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="8hqlimWZcWNbY88Txe8v">
+    <mxGraphModel dx="1041" dy="1975" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-8" parent="1" style="shape=mermaidUsecaseActor;actorType=normal;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="お客様" vertex="1">
+          <mxGeometry height="72" width="56" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-9" parent="1" style="shape=mermaidUsecaseActor;actorType=normal;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="店員" vertex="1">
+          <mxGeometry height="72" width="56" x="760" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-11" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;verticalAlign=top;" value="&lt;span style=&quot;color: rgb(66, 66, 66); font-family: __Inter_7c7bf3, __Inter_Fallback_7c7bf3; font-size: medium; text-align: start; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;モバイルオーダーアプリ&lt;/span&gt;" vertex="1">
+          <mxGeometry height="640" width="640" x="90" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-29" edge="1" parent="1" source="Wil_-1YoE0TgcgveSpCK-18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Wil_-1YoE0TgcgveSpCK-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;align=center;" value="メニューを見る" vertex="1">
+          <mxGeometry height="50" width="270" x="250" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-30" edge="1" parent="1" source="Wil_-1YoE0TgcgveSpCK-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;align=center;" value="商品を注文する" vertex="1">
+          <mxGeometry height="50" width="270" x="250" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-31" edge="1" parent="1" source="Wil_-1YoE0TgcgveSpCK-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="154.7108433734943" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;align=center;" value="注文状況を確認する" vertex="1">
+          <mxGeometry height="50" width="270" x="250" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="cS35Qg095-tcIGIgNKfc-5" edge="1" parent="1" source="Wil_-1YoE0TgcgveSpCK-22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Wil_-1YoE0TgcgveSpCK-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;align=center;" value="注文を取り消す" vertex="1">
+          <mxGeometry height="50" width="270" x="250" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="cS35Qg095-tcIGIgNKfc-6" edge="1" parent="1" source="Wil_-1YoE0TgcgveSpCK-25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Wil_-1YoE0TgcgveSpCK-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wil_-1YoE0TgcgveSpCK-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;align=center;" value="注文を受け渡す" vertex="1">
+          <mxGeometry height="50" width="270" x="260" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
