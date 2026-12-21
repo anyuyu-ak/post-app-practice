@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="fSBj_OlTBW2_EOC7JLX7">
+    <mxGraphModel dx="902" dy="1177" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pxVb0wcZ_QE_TLjIsfEw-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;verticalAlign=top;" value="投稿編集画面" vertex="1">
+          <mxGeometry height="666" width="666" x="24" y="-115" as="geometry" />
+        </mxCell>
+        <mxCell id="pxVb0wcZ_QE_TLjIsfEw-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="タイトル" vertex="1">
+          <mxGeometry height="60" width="525.06" x="104.94" y="-48" as="geometry" />
+        </mxCell>
+        <mxCell id="pxVb0wcZ_QE_TLjIsfEw-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="カテゴリ" vertex="1">
+          <mxGeometry height="60" width="525.06" x="104.94" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="pxVb0wcZ_QE_TLjIsfEw-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="本文" vertex="1">
+          <mxGeometry height="60" width="525.06" x="101" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pxVb0wcZ_QE_TLjIsfEw-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="更新" vertex="1">
+          <mxGeometry height="60" width="267" x="99" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="pxVb0wcZ_QE_TLjIsfEw-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="更新" vertex="1">
+          <mxGeometry height="60" width="267" x="383" y="238" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
