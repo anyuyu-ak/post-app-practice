@@ -1,0 +1,35 @@
+<mxfile host="65bd71144e">
+    <diagram name="ページ-1" id="GVHumteXliQoTJPzvMlF">
+        <mxGraphModel dx="534" dy="355" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="jXYMFEwpwosRCsh0aGiU-2" edge="1" parent="1" source="plh-i_vrLzAaqZu4OrVP-1" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=ERzeroToMany;endFill=0;startArrow=ERmandOne;startFill=0;" target="plh-i_vrLzAaqZu4OrVP-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="jXYMFEwpwosRCsh0aGiU-5" connectable="0" parent="jXYMFEwpwosRCsh0aGiU-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="一人のユーザーは複数の投稿ができる" vertex="1">
+                    <mxGeometry relative="1" x="-0.1215" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="plh-i_vrLzAaqZu4OrVP-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="ユーザー" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="jXYMFEwpwosRCsh0aGiU-3" edge="1" parent="1" source="plh-i_vrLzAaqZu4OrVP-2" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;" target="plh-i_vrLzAaqZu4OrVP-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="jXYMFEwpwosRCsh0aGiU-6" connectable="0" parent="jXYMFEwpwosRCsh0aGiU-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="一つのカテゴリーは複数の投稿がある" vertex="1">
+                    <mxGeometry relative="1" x="-0.188" y="-1" as="geometry">
+                        <mxPoint x="24" y="-1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="plh-i_vrLzAaqZu4OrVP-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="投稿" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="plh-i_vrLzAaqZu4OrVP-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="カテゴリー" vertex="1">
+                    <mxGeometry height="60" width="120" x="440" y="230" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
